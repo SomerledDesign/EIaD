@@ -2,6 +2,8 @@
 
 Small Python CLI that picks a random British / English idiom from a built-in dictionary and emails it (Gmail SMTP) to one address or a list.
 
+More from Somerled Design, including electronics kits, at [shop.somerled.design](https://shop.somerled.design).
+
 Repo name is **EIaD** (capital **i**). Sibling spirit to [WaD](https://github.com/SomerledDesign/WaD) (Word a Day).
 
 ## Dictionary
